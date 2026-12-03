@@ -20,7 +20,7 @@ short average_search_time(pfunc_search method,
     PDICT* dicts;
     clock_t ini,fin;
     int ret; 
-    double average; 
+    double average=0.0; 
     int max_val,min_val;
     int pos; 
 
@@ -78,7 +78,7 @@ short average_search_time(pfunc_search method,
     {
         for ( i = 0; i < n_perms; i++)
         {
-            free(dicts[i]);
+            free_dictionary(dicts[i]);
         }
         free(dicts);
         free(key);
@@ -122,7 +122,7 @@ short average_search_time(pfunc_search method,
 
     for ( i = 0; i < n_perms; i++)
         {
-            free(dicts[i]);
+            free_dictionary(dicts[i]);
         }
         free(dicts);
         free(key);
