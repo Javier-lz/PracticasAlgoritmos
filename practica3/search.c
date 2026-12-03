@@ -12,7 +12,7 @@ PDICT init_dictionary(int size, char order){
     dic->n_data=0; 
     dic->table=(int * ) malloc(size*sizeof(int)); 
     if (!dic->table){
-        free(dic); 
+        free_dictionary(dic); 
         return NULL; 
     }
     return dic; 
@@ -21,7 +21,7 @@ PDICT init_dictionary(int size, char order){
 
 void free_dictionary(PDICT pdict){
 
-    if(!pdict){
+    if(pdict){
         free(pdict->table);
         free(pdict);
     }
@@ -81,13 +81,13 @@ int massive_insertion_dictionary(PDICT pdict, int *keys, int n_keys){
 
 int search_dictionary(PDICT pdict, int key, int *ppos, pfunc_search method){
     int count=0;
-    int pos; 
+   
 
     if (!pdict || key<0 || !ppos || method==NULL)
     {
         return ERR;
     }
-    count=method(pdict->table, 0, pdict->n_data-1, key,&pos);
+    count=method(pdict->table, 0, pdict->n_data-1, key,ppos);
     if (count==ERR)
         return ERR;
 
@@ -154,7 +154,7 @@ int bin_search(int* table, int F, int L , int key, int*ppos){
             return count;
         }
         else if ( table[m]<key){
-            l=m; 
+            l=m+1; 
 
         }
         else{
