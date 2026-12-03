@@ -50,7 +50,7 @@ int insert_dictionary(PDICT pdict, int key){
         {
             pdict->table[j+1]=pdict->table[j];
             j--;
-            count;
+            count++;
         }
         pdict->table[j+1]=A;
     }
@@ -81,13 +81,13 @@ int massive_insertion_dictionary(PDICT pdict, int *keys, int n_keys){
 
 int search_dictionary(PDICT pdict, int key, int *ppos, pfunc_search method){
     int count=0;
+    int pos; 
 
-    if (!pdict || key<0 || !ppos || method==ERR)
+    if (!pdict || key<0 || !ppos || method==NULL)
     {
         return ERR;
     }
-    
-    count=method(pdict->table, 0, pdict->n_data-1, key);
+    count=method(pdict->table, 0, pdict->n_data-1, key,&pos);
     if (count==ERR)
         return ERR;
 

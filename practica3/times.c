@@ -1,4 +1,5 @@
 #include "times.h"
+#include "permutations.h"
 #include "search.h"
 #include <time.h>
 #include <stdio.h>
@@ -34,7 +35,7 @@ short average_search_time(pfunc_search method,
         return ERR;
     }
     
-    dicts=malloc(n_perms,sizeof(DICT)); 
+    dicts=malloc(n_perms*sizeof(DICT)); 
     if(!dicts){
         return ERR; 
     }
@@ -76,11 +77,15 @@ short average_search_time(pfunc_search method,
         free(key);
         return ERR;
     }
-    
+  
     for (j=0;j<n_perms;j++){
         for (i=0; i<n_keys;i++){
             ret = search_dictionary(dicts[j],key[i],&pos,method); 
             average+=ret/n_keys/n_perms; 
+            if (i == 0) {
+            min_val = ret;
+            max_val = ret;
+        }
             
             if (ret > max_val){
                 max_val=ret;
