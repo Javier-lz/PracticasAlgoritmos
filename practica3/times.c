@@ -43,6 +43,13 @@ short average_search_time(pfunc_search method,
 
     for(i = 0; i<n_perms; i++){
         dicts[i]=init_dictionary(size,order); 
+        if(!dicts[i]){
+            for(int j=0; j<i;j++){
+                free_dictionary(dicts[j]); 
+            }
+            free(dicts); 
+            return ERR;
+        }
 
         massive_insertion_dictionary(dicts[i],perms[i],size); 
     }
@@ -58,7 +65,7 @@ short average_search_time(pfunc_search method,
     {
         for ( i = 0; i < n_perms; i++)
         {
-            free(dicts[i]);
+            free_dictionary(dicts[i]);
         }
         free(dicts);
         return ERR;
@@ -100,7 +107,7 @@ short average_search_time(pfunc_search method,
     {
         for ( i = 0; i < n_perms; i++)
         {
-            free(dicts[i]);
+            free_dictionary(dicts[i]);
         }
         free(dicts);
         free(key);
@@ -113,13 +120,13 @@ short average_search_time(pfunc_search method,
     ptime->average_ob=average; 
     ptime->time= ((double)(fin - ini) / CLOCKS_PER_SEC) / n_perms/n_keys;
 
-    for ( i = 0; i < n_perms; i++){
+    for ( i = 0; i < n_perms; i++)
         {
             free(dicts[i]);
         }
         free(dicts);
         free(key);
-    }
+    
     
     return OK;
 }
