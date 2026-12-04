@@ -189,7 +189,10 @@ short save_time_table(char* file, PTIME_AA ptime, int n_times)
   
  
   for (j=0; j<n_times;j++){
-    if(fprintf(fp,"%d %d %f %f %d %d\n", ptime[j].size,ptime[j].n_elems,ptime[j].time,ptime[j].average_ob,ptime[j].min_ob,ptime[j].max_ob)<0){
+    if (fprintf(fp, "%d %d %.10f %.10f %d %d\n",
+            ptime[j].size, ptime[j].n_elems,
+            ptime[j].time, ptime[j].average_ob,
+            ptime[j].min_ob, ptime[j].max_ob) < 0) {
       if(fclose(fp)!=0)
         return ERR; 
         
