@@ -1,0 +1,324 @@
+
+
+*******************************************************************************
+Fri Dec  4 22:40:30 2026
+
+
+FIT:    data read from "datos/uniform_sorted_linear.log" using 1:3
+        format = x:z
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x) = a*x + b
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a             b            
+   0 4.7757723190e-11   0.00e+00  4.44e-08    1.000000e-11   1.000000e-08
+   4 2.0221663879e-14  -1.20e-03  4.44e-12    3.757921e-10  -8.616667e-08
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 2.02217e-14
+rel. change during last iteration : -1.19974e-08
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 5.02763e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2.52771e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = 3.75792e-10      +/- 5.535e-12    (1.473%)
+b               = -8.61667e-08     +/- 3.435e-08    (39.86%)
+
+correlation matrix of the fit parameters:
+                a      b      
+a               1.000 
+b              -0.886  1.000 
+
+
+*******************************************************************************
+Fri Dec  4 22:40:30 2026
+
+
+FIT:    data read from "datos/uniform_sorted_binary.log" using 1:3
+        format = x:z
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: g(x)
+	g(x) = c*log(x) + d
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   c             d            
+   0 6.9707101005e-14   0.00e+00  6.01e-09    1.000000e-09   1.000000e-09
+   5 8.3767187581e-17  -1.63e-05  6.01e-14    1.300658e-08  -1.705191e-08
+
+After 5 iterations the fit converged.
+final sum of squares of residuals : 8.37672e-17
+rel. change during last iteration : -1.63244e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.23588e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.04709e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+c               = 1.30066e-08      +/- 1.471e-09    (11.31%)
+d               = -1.70519e-08     +/- 1.243e-08    (72.89%)
+
+correlation matrix of the fit parameters:
+                c      d      
+c               1.000 
+d              -0.997  1.000 
+
+
+*******************************************************************************
+Fri Dec  4 22:40:30 2026
+
+
+FIT:    data read from "datos/uniform_sorted_auto.log" using 1:3
+        format = x:z
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x)
+	h(x) = e*x + k
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   e             k            
+   0 5.2418767110e-11   0.00e+00  4.44e-08    1.000000e-11   1.000000e-08
+   4 8.7330290545e-14  -1.53e-04  4.44e-12    3.866745e-10  -4.612000e-08
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 8.73303e-14
+rel. change during last iteration : -1.52626e-09
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.04481e-07
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.09163e-14
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+e               = 3.86675e-10      +/- 1.15e-11     (2.975%)
+k               = -4.612e-08       +/- 7.137e-08    (154.8%)
+
+correlation matrix of the fit parameters:
+                e      k      
+e               1.000 
+k              -0.886  1.000 
+
+
+*******************************************************************************
+Fri Dec  4 22:42:49 2026
+
+
+FIT:    data read from "datos/potential_sorted_linear.log" using 1:3
+        format = x:z
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x) = a*x + b
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a             b            
+   0 3.3501800000e-15   0.00e+00  4.44e-08    1.000000e-11   1.000000e-08
+   4 3.8316896970e-16  -4.13e-03  4.44e-12    4.646061e-12   4.720667e-08
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 3.83169e-16
+rel. change during last iteration : -4.12904e-08
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 6.9207e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 4.78961e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = 4.64606e-12      +/- 7.619e-13    (16.4%)
+b               = 4.72067e-08      +/- 4.728e-09    (10.01%)
+
+correlation matrix of the fit parameters:
+                a      b      
+a               1.000 
+b              -0.886  1.000 
+
+
+*******************************************************************************
+Fri Dec  4 22:42:49 2026
+
+
+FIT:    data read from "datos/potential_sorted_binary.log" using 1:3
+        format = x:z
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: g(x)
+	g(x) = c*log(x) + d
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   c             d            
+   0 2.2368052194e-14   0.00e+00  6.01e-09    1.000000e-09   1.000000e-09
+   5 1.6354649042e-16  -2.28e-06  6.01e-14    7.684691e-09  -8.381243e-09
+
+After 5 iterations the fit converged.
+final sum of squares of residuals : 1.63546e-16
+rel. change during last iteration : -2.28162e-11
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 4.52143e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2.04433e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+c               = 7.68469e-09      +/- 2.056e-09    (26.76%)
+d               = -8.38124e-09     +/- 1.737e-08    (207.2%)
+
+correlation matrix of the fit parameters:
+                c      d      
+c               1.000 
+d              -0.997  1.000 
+
+
+*******************************************************************************
+Fri Dec  4 22:42:49 2026
+
+
+FIT:    data read from "datos/potential_sorted_auto.log" using 1:3
+        format = x:z
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x)
+	h(x) = e*x + k
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   e             k            
+   0 3.8794400000e-15   0.00e+00  4.44e-08    1.000000e-11   1.000000e-08
+   4 1.9505587879e-16  -9.31e-03  4.44e-12    3.441212e-12   4.975333e-08
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 1.95056e-16
+rel. change during last iteration : -9.3145e-08
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 4.93781e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 2.4382e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+e               = 3.44121e-12      +/- 5.436e-13    (15.8%)
+k               = 4.97533e-08      +/- 3.373e-09    (6.78%)
+
+correlation matrix of the fit parameters:
+                e      k      
+e               1.000 
+k              -0.886  1.000 
+
+
+*******************************************************************************
+Fri Dec  4 22:43:35 2026
+
+
+FIT:    data read from "datos/gaussian_sorted_linear.log" using 1:3
+        format = x:z
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x) = a*x + b
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a             b            
+   0 5.3351655300e-11   0.00e+00  4.44e-08    1.000000e-11   1.000000e-08
+   4 7.5022959515e-14  -1.10e-05  4.44e-12    3.783442e-10   3.552667e-08
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 7.5023e-14
+rel. change during last iteration : -1.09642e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 9.68394e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 9.37787e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = 3.78344e-10      +/- 1.066e-11    (2.818%)
+b               = 3.55267e-08      +/- 6.615e-08    (186.2%)
+
+correlation matrix of the fit parameters:
+                a      b      
+a               1.000 
+b              -0.886  1.000 
+
+
+*******************************************************************************
+Fri Dec  4 22:43:35 2026
+
+
+FIT:    data read from "datos/gaussian_sorted_binary.log" using 1:3
+        format = x:z
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: g(x)
+	g(x) = c*log(x) + d
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   c             d            
+   0 5.4167139562e-14   0.00e+00  6.01e-09    1.000000e-09   1.000000e-09
+   5 8.9366633840e-17  -3.44e-06  6.01e-14    8.512148e-09   1.111306e-08
+
+After 5 iterations the fit converged.
+final sum of squares of residuals : 8.93666e-17
+rel. change during last iteration : -3.43693e-11
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 3.34228e-09
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.11708e-17
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+c               = 8.51215e-09      +/- 1.52e-09     (17.86%)
+d               = 1.11131e-08      +/- 1.284e-08    (115.5%)
+
+correlation matrix of the fit parameters:
+                c      d      
+c               1.000 
+d              -0.997  1.000 
+
+
+*******************************************************************************
+Fri Dec  4 22:43:35 2026
+
+
+FIT:    data read from "datos/gaussian_sorted_auto.log" using 1:3
+        format = x:z
+        #datapoints = 10
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x)
+	h(x) = e*x + k
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   e             k            
+   0 4.3987494710e-11   0.00e+00  4.44e-08    1.000000e-11   1.000000e-08
+   4 3.5161532970e-14  -8.43e-05  4.44e-12    3.483594e-10   6.633333e-09
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 3.51615e-14
+rel. change during last iteration : -8.42645e-10
+
+degrees of freedom    (FIT_NDF)                        : 8
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 6.62962e-08
+variance of residuals (reduced chisquare) = WSSR/ndf   : 4.39519e-15
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+e               = 3.48359e-10      +/- 7.299e-12    (2.095%)
+k               = 6.63333e-09      +/- 4.529e-08    (682.7%)
+
+correlation matrix of the fit parameters:
+                e      k      
+e               1.000 
+k              -0.886  1.000 
